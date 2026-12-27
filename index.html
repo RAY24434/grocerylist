@@ -92,14 +92,12 @@
 
                 <!-- ADD ITEM -->
                 <div class="card">
+                <details>
+                   <summary>Add Grocery Item</summary>
 
-                    <h2>Add Grocery Item</h2>
-
-                    <p class="card-subtitle">
+                        <p class="card-subtitle">
                         Add what you plan to buy and its expected price.
                     </p>
-
-
                     <div class="form-grid">
 
                         <input
@@ -145,6 +143,7 @@
                     </button>
 
                 </div>
+                </details>
 
 
                 <!-- GROCERY ITEMS -->
@@ -178,7 +177,7 @@
     </p>
 
 </div>
-
+<div class="trackers">
 <div class="grocery-search">
     <input
         type="search"
@@ -215,6 +214,7 @@
         <option value="priceHigh">Price (highest first)</option>
     </select>
 
+</div>
 </div>
 
 
@@ -386,8 +386,8 @@
                 id="savedScreen">
 
                 <div class="card">
-
-                    <h2>📋 Saved Lists</h2>
+                    <details>
+                    <summary>📋 Save Lists</summary>
 
                     <p class="card-subtitle">
 
@@ -415,6 +415,8 @@
                     <button class="small-button" id="cancelEditListButton" style="display: none;">
                         Cancel Editing
                         </button>
+                        </details>
+
 
                 </div>
 

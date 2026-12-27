@@ -543,13 +543,14 @@ function updateShoppingProgress() {
     document.getElementById(
         "progressPercentage"
     ).textContent = `${percentage}%`;
+    let message =
+        `${boughtItems} of ${totalItems} items bought`;
 
     document.getElementById(
         "progressFill"
     ).style.width = `${percentage}%`;
 
-    let message =
-        `${boughtItems} of ${totalItems} items bought`;
+   
 
     if (totalItems > 0 && percentage === 100) {
         message = "🎉 Shopping complete! You've bought everything.";
@@ -676,8 +677,8 @@ function updateTotal() {
 
         }, 0);
 
-    totalDisplay.textContent =
-        formatMoney(total);
+    totalDisplay.textContent = 
+        formatMoney(total) + " " + "left to spend";
 
     updateBudgetStatus(total);
 }
@@ -705,7 +706,7 @@ function updateBudgetStatus(total) {
     if (difference > 0) {
 
         budgetStatus.textContent =
-            `✅ You have ${formatMoney(difference)} left in your budget.`;
+            `✅ You have spent ${formatMoney(difference)} from your budget.`;
 
         budgetStatus.className =
             "budget-status good";
@@ -713,7 +714,7 @@ function updateBudgetStatus(total) {
     } else if (difference === 0) {
 
         budgetStatus.textContent =
-            "🎯 Your remaining shopping cost matches your budget.";
+            "🎯 Your have not spent anything from your budget.";
 
         budgetStatus.className =
             "budget-status good";
@@ -1437,9 +1438,8 @@ function renderSavedLists() {
     ----------------------------- */
 
     savedListsSummary.textContent =
-        `${savedLists.length} list${savedLists.length === 1 ? "" : "s"} • ` +
-        `${totalSavedItems} item${totalSavedItems === 1 ? "" : "s"} • ` +
-        `${formatMoney(totalSavedValue)}`;
+        `${savedLists.length} list${savedLists.length === 1 ? "" : "s"} • ` ;
+       
 
 
     savedListsContainer.innerHTML = "";
@@ -1513,28 +1513,16 @@ function renderSavedLists() {
 
                     •
 
+                    <strong>
                     ${formatMoney(total)}
-
-                </div>
-
-                <p>
-
-                    ${list.items.length}
-                    ${
-                        list.items.length === 1
-                        ? "item"
-                        : "items"
-                    }
+                </strong>
 
                     •
 
                     ${list.updatedAt || list.date}
 
-                </p>
+                </div>
 
-                <strong>
-                    ${formatMoney(total)}
-                </strong>
 
             </div>
 

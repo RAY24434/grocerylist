@@ -38,6 +38,7 @@ input {
 }
 
 button {
+    margin: 10px;
     cursor: pointer;
 }
 
@@ -70,8 +71,8 @@ button {
 }
 
 .brand {
-    margin: 0;
-    font-size: 28px;
+    margin: 10px;
+    font-size: 18px;
     font-weight: 700;
 }
 
@@ -104,7 +105,7 @@ main {
 
 .card h2 {
     margin: 0 0 12px;
-    font-size: 19px;
+    font-size: 15px;
 }
 
 .card h3 {
@@ -387,8 +388,8 @@ input::placeholder {
     background: #f0fdf4;
     border: 1px solid #bbf7d0;
     border-radius: 12px;
-    padding: 16px;
-    margin: 16px 0;
+    padding: 10px;
+    margin: 10px 0;
 }
 
 .progress-heading {
@@ -401,7 +402,7 @@ input::placeholder {
 
 .progress-heading h3 {
     margin: 0;
-    font-size: 16px;
+    font-size: 14px;
     color: #166534;
 }
 
@@ -509,6 +510,12 @@ input::placeholder {
     font-size: 14px;
 }
 
+.trackers {
+    background: #dcfce7;
+    border-radius: 8px;
+     padding: 5px;
+}
+
 @media (max-width: 480px) {
     .category-filter {
         align-items: flex-start;
@@ -604,7 +611,7 @@ input::placeholder {
 
 .saved-list-name {
     margin: 0;
-    font-size: 16px;
+    font-size: 10px;
     font-weight: 700;
 }
 
